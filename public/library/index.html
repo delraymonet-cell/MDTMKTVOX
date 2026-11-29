@@ -187,7 +187,7 @@ query=document.getElementById('filter'),select=document.getElementById('genre'),
 status=document.getElementById('status'),reset=document.getElementById('reset');
 let records=[];
 const observedViews={'vox-002':34,'vox-031':24,'vox-035':10,'vox-001':5};
-const alternateToPrimary={'vox-026':'vox-020','vox-042':'vox-024','vox-003':'vox-032'};
+const alternateToPrimary={'vox-026':'vox-020','vox-042':'vox-024','vox-003':'vox-032','vox-060':'vox-059'};
 const genreColors={
  'Fiction':'#D9A5CA','Theatre':'#E7A078','Poetry':'#A6C9FA',
  'Magazine':'#D8EF57','Essays & Criticism':'#E8BF81',
@@ -195,7 +195,7 @@ const genreColors={
 };
 const genreColor=category=>genreColors[category]||'#DDD4C6';
 const el=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n};
-const safeUrl=s=>{try{const u=new URL(s);return u.protocol==='https:'&&['linkjar.to','pdflink.to'].includes(u.hostname)?u.href:null}catch{return null}};
+const safeUrl=s=>{try{const u=new URL(s);return u.protocol==='https:'&&['linkjar.to','linkjar.me','pdflink.to'].includes(u.hostname)?u.href:null}catch{return null}};
 const hash=s=>{let v=0;for(let i=0;i<s.length;i++)v=((v<<5)-v+s.charCodeAt(i))|0;return Math.abs(v)};
 const primaryFor=id=>alternateToPrimary[id]||id;
 const hasViews=b=>Number.isFinite(observedViews[b.id]);

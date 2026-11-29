@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "byline": "Monet Marcel by Delray",
-  "lastUpdated": "2026-10-31",
+  "lastUpdated": "2026-11-29",
   "editorialNote": "Catalog blurbs are specific to their works when manuscript text or author-provided source summaries are available. Unreviewed entries retain existing copy pending access to the publication itself; do not present unverified descriptions as read manuscripts.",
   "items": [
     {
@@ -441,6 +441,125 @@
       "url": "https://pdflink.to/0f328c91/",
       "description": "DRAFT: publisher-supplied link. Not labeled as a finished edition.",
       "id": "vox-053"
+    },
+    {
+      "id": "vox-055",
+      "title": "The Fourth Apple",
+      "category": "Fiction",
+      "format": "PDF",
+      "url": "https://linkjar.me/a72fb50d/"
+    },
+    {
+      "id": "vox-056",
+      "title": "Four Tatum Before Flaring",
+      "category": "Fiction",
+      "format": "PDF",
+      "url": "https://linkjar.me/90a80c6a/"
+    },
+    {
+      "id": "vox-057",
+      "title": "Monet Marcel by Delray — Artist CV",
+      "category": "Research & Studio",
+      "format": "PDF",
+      "url": "https://linkjar.me/mmdelraycv/"
+    },
+    {
+      "id": "vox-058",
+      "title": "BRIGADE BOMBMAID: BRIDGET SQYDSAFGSKY",
+      "category": "Fiction",
+      "format": "PDF",
+      "url": "https://linkjar.me/b8be6bb/"
+    },
+    {
+      "id": "vox-059",
+      "title": "Delray Above All",
+      "category": "Fiction",
+      "format": "PDF",
+      "url": "https://linkjar.me/delrayaa/"
+    },
+    {
+      "id": "vox-060",
+      "title": "Delray Above All — Alternate Link",
+      "category": "Fiction",
+      "format": "PDF",
+      "url": "https://linkjar.me/aboveqll/"
+    },
+    {
+      "id": "vox-061",
+      "title": "Professional Branding",
+      "category": "Research & Studio",
+      "format": "PowerPoint",
+      "url": "https://linkjar.me/branding/"
+    },
+    {
+      "id": "vox-062",
+      "title": "BARDcard",
+      "category": "Research & Studio",
+      "format": "PDF",
+      "url": "https://linkjar.me/944dd0d8/"
+    },
+    {
+      "id": "vox-063",
+      "title": "yellaTAILS",
+      "category": "Research & Studio",
+      "format": "PDF",
+      "url": "https://linkjar.me/9f660f18/"
+    },
+    {
+      "id": "vox-064",
+      "title": "MSSNG FGRS",
+      "category": "Fiction",
+      "format": "PDF",
+      "url": "https://linkjar.me/missing/"
+    },
+    {
+      "id": "vox-065",
+      "title": "Carthago Coteau: The Last Caper of the Devsranve Family",
+      "category": "Fiction",
+      "format": "PDF",
+      "url": "https://linkjar.me/caper1/"
+    },
+    {
+      "id": "vox-066",
+      "title": "Days Awake: A Play",
+      "category": "Theatre",
+      "format": "PDF",
+      "url": "https://linkjar.me/dysawke/"
+    },
+    {
+      "id": "vox-067",
+      "title": "b.b.: asphalt in night",
+      "category": "Writing",
+      "format": "PDF",
+      "url": "https://linkjar.me/a06e554d/"
+    },
+    {
+      "id": "vox-068",
+      "title": "RMKS Rules and Policy",
+      "category": "Research & Studio",
+      "format": "Word",
+      "url": "https://linkjar.to/rmks/"
+    },
+    {
+      "id": "vox-069",
+      "title": "Ivory Tome",
+      "category": "Writing",
+      "format": "PDF",
+      "url": "https://linkjar.to/ivoryt/"
+    },
+    {
+      "id": "vox-070",
+      "title": "Subjective Grammar",
+      "category": "Essays & Criticism",
+      "format": "PDF",
+      "url": "https://linkjar.to/12742c24/"
+    },
+    {
+      "id": "vox-071",
+      "title": "Tigger and Camus",
+      "category": "Essays & Criticism",
+      "format": "PDF",
+      "url": "https://linkjar.to/528d55d6/"
     }
   ]
 }

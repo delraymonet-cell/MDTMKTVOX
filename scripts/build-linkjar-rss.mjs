@@ -22,7 +22,7 @@ function publicLinkjarUrl(value) {
   if (typeof value !== 'string') return null;
   try {
     const url = new URL(value);
-    if (url.protocol !== 'https:' || url.hostname !== 'linkjar.to' ||
+    if (url.protocol !== 'https:' || !['linkjar.to', 'linkjar.me'].includes(url.hostname) ||
         url.username || url.password || url.port || url.search || url.hash ||
         url.pathname === '/') return null;
     return url;

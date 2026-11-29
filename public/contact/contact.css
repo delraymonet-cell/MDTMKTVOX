@@ -34,6 +34,17 @@
   line-height: 1.65;
 }
 
+.contact-bio {
+  max-width: 64ch;
+  margin-bottom: 34px;
+}
+
+.contact-bio p {
+  margin: 0 0 15px;
+  color: var(--dim);
+  line-height: 1.65;
+}
+
 .contact-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
@@ -42,6 +53,7 @@
   border-top: 1px solid var(--static);
 }
 
+.contact-bio h2,
 .contact-grid h2 {
   margin: 0 0 15px;
   font-size: 24px;
