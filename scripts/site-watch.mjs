@@ -39,7 +39,7 @@ if(catalog?.status===200){
    const items=Array.isArray(data.items)?data.items:[];
    const valid=items.filter(it=>it.category!=='Draft');
    const bad=valid.filter(it=>{
-     try{const u=new URL(it.url);return u.protocol!=='https:'||!['linkjar.to','pdflink.to'].includes(u.hostname)}catch{return true}
+     try{const u=new URL(it.url);return u.protocol!=='https:'||!['linkjar.to','linkjar.me','pdflink.to'].includes(u.hostname)}catch{return true}
    });
    check('Catalog integrity',items.length>0&&bad.length===0,items.length+' entries, '+bad.length+' unsafe/invalid URL(s)',true);
  }catch(e){check('Catalog JSON',false,e.message,true)}
