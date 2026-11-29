@@ -19,7 +19,7 @@
     const link=event.target.closest('a[href]');
     if(!link) return;
     let url;try{url=new URL(link.href,location.href)}catch{return}
-    if(url.hostname==='linkjar.to'||url.hostname==='pdflink.to') {
+    if(['linkjar.to', 'linkjar.me', 'pdflink.to'].includes(url.hostname)) {
       const card=link.closest('.archive-card');
       send('publication_click',{title:(card?.querySelector('h2')?.textContent||link.textContent||'').slice(0,100),genre:(card?.querySelector('.label')?.textContent||'').slice(0,80)});
     } else if(url.pathname.startsWith('/library/')) send('library_click');
