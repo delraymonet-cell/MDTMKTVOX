@@ -29,7 +29,7 @@ No API keys, API subscriptions, credentials, build tools, JavaScript dependencie
 1. Download and unzip this project.
 2. Make a free GitHub repository, e.g. `mdnt-mrkt-vox`. Upload **everything inside** the unzipped folder, including `netlify.toml`, `public`, and `netlify/functions`.
 3. Visit https://app.netlify.com/ → Add new project → Import an existing project → select GitHub → select the repository.
-4. Netlify will read `netlify.toml`. If asked, use **Publish directory** `public`, **Functions directory** `netlify/functions`, and build command `node scripts/build-linkjar-rss.mjs`.
+4. Netlify will read `netlify.toml`. The build generates the RSS feed, then copies `public/` to the **Publish directory** `dist/` and applies the shared HTML head template. The **Functions directory** is `netlify/functions`.
 5. Click **Deploy**. Netlify supplies a public `*.netlify.app` address. Open it and confirm episode listings and audio playback.
 6. Optionally rename the Netlify site to something like `mdnt-mrkt-vox` if that name is available, or attach a domain you control under Netlify's Domain management.
 7. Keep publishing episodes on Substack. The live website will automatically reflect public updates as its RSS is fetched. No site rebuild needed for episodes.
@@ -46,6 +46,10 @@ No API keys, API subscriptions, credentials, build tools, JavaScript dependencie
 ## Optional desktop preview
 
 Opening `public/index.html` from disk may show the layout, but CSS and JS use root-relative URLs, so for reliable testing serve `public` on localhost. Even then, without the serverless function the RSS list remains offline by design. The fully working version requires Netlify Functions.
+
+## X conversion tracking
+
+The Netlify build inserts `templates/document-head.html` into every HTML page before `</head>`, configuring X pixel `rmup2`. Pages served directly from `public/` do not include the pixel. After publishing, open the live site and check X Ads Manager → Tools → Events manager for recent activity on `rmup2`. Activity can take a few minutes to appear.
 
 ## Linkjar publication RSS
 
