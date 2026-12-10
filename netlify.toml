@@ -1,6 +1,6 @@
 [build]
-  command = "node scripts/build-linkjar-rss.mjs"
-  publish = "public"
+  command = "node scripts/build-linkjar-rss.mjs && node scripts/publish-pages.mjs"
+  publish = "dist"
   functions = "netlify/functions"
 
 [[redirects]]

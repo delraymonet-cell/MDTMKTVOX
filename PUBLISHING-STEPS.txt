@@ -13,16 +13,17 @@ RECOMMENDED METHOD: NETLIFY + GITHUB
 2. Create a GitHub account or sign into GitHub: https://github.com
 3. Create a new repository called mdnt-mrkt-vox (any name works).
 4. Upload all files FROM INSIDE the unzipped project folder to that repository.
-   Keep these three at the repository top level:
+   Keep the project files at the repository top level, including:
        netlify.toml
        public/  (contains index.html, styles.css, app.js, and assets/)
        netlify/functions/  (contains podcast.mjs)
+       scripts/ and templates/  (generate the publish directory)
 5. Sign into Netlify: https://app.netlify.com
 6. Select Add new project > Import an existing project > GitHub.
 7. Select the GitHub repo you just created and deploy.
    Settings from netlify.toml should be detected automatically.
-   If not, set Publish directory to public, Functions directory to
-   netlify/functions, and leave Build command blank.
+   If not, set Publish directory to dist, Functions directory to
+   netlify/functions, and use the build command from netlify.toml.
 8. Open the live Netlify link supplied after deployment.
 9. TEST: Open https://YOUR-SITE.netlify.app/api/feed
    - You should see XML from your podcast RSS.
@@ -33,7 +34,7 @@ RECOMMENDED METHOD: NETLIFY + GITHUB
     your Substack navigation. Optionally connect a custom domain.
 
 IMPORTANT: Drag-and-drop deployment of the public/ folder shows only
-STATIC DESIGN; it does not publish the RSS serverless function.
+STATIC DESIGN; it does not publish the RSS serverless function or add the shared X pixel.
 For LIVE RSS updates use Git-connected Netlify as above.
 
 TO UPDATE EPISODES
